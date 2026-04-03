@@ -1,0 +1,9 @@
+# Ignore specific folders
+model/
+dataset/
+svhn_data/
+CLIP_attack/attack_results/
+
+# Ignore common large model/checkpoint and dataset binary files
+*.pth
+*.npz
